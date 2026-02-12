@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hari Prasanna | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            color:#333;
+        }
+
+        nav{
+            background:#2c3e50;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#ffd700;
+        }
+
+        header{
+            background:linear-gradient(to right,#3498db,#6dd5fa);
+            color:white;
+            padding:40px 20px;
+            text-align:center;
+        }
+
+        header img{
+            width:120px;
+            height:120px;
+            border-radius:50%;
+            margin-bottom:15px;
+        }
+
+        section{
+            padding:40px 20px;
+            text-align:center;
+        }
+
+        h2{
+            margin-bottom:20px;
+            color:#2c3e50;
+        }
+
+        .card{
+            background:white;
+            width:85%;
+            max-width:700px;
+            margin:15px auto;
+            padding:20px;
+            border-radius:8px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .btn{
+            display:inline-block;
+            padding:10px 20px;
+            background:#2c3e50;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+            margin-top:10px;
+        }
+
+        .btn:hover{
+            background:#1a252f;
+        }
+
+        footer{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+        hr{
+            margin:15px 0;
+        }
+
+        @media(max-width:600px){
+            .card{
+                width:95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <img src="profile.jpg" alt="Profile Photo">
+    <h1>Hari Prasanna</h1>
+    <p>College Student | Web Development Enthusiast</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>I am a college student passionate about building websites and learning new technologies.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript (Basics)</div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>Designed and developed a responsive portfolio using HTML and CSS.</p>
+    </div>
+    <div class="card">
+        <h3>Simple Login Page</h3>
+        <p>Created a basic login form layout using HTML and CSS.</p>
+    </div>
+</section>
+
+<section id="resume">
+    <h2>Resume</h2>
+    <div class="card" style="text-align:left">
+
+        <h3>Career Objective</h3>
+        <p>Motivated college student seeking opportunities to enhance my web development skills and contribute to real-world projects.</p>
+
+        <hr>
+
+        <h3>Education</h3>
+        <p><strong>Bachelor's Degree</strong><br>
+        BITS Sathy (2025 - Present)</p>
+
+        <hr>
+
+        <h3>Technical Skills</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript (Basics)</li>
+        </ul>
+
+        <hr>
+
+        <h3>Projects</h3>
+        <ul>
+            <li>Personal Portfolio Website</li>
+            <li>Simple Login Page Design</li>
+        </ul>
+
+        <hr>
+
+        <h3>Contact Information</h3>
+        <p>Email: hariprasannas.al25@bitsathy.ac.in</p>
+
+        <br>
+        <a href="resume.pdf" download class="btn">Download Full Resume (PDF)</a>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email:
+            <a href="mailto:hariprasannas.al25@bitsathy.ac.in">
+                hariprasannas.al25@bitsathy.ac.in
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Hari Prasanna</p>
+</footer>
+
+</body>
+</html>
